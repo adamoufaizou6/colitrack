@@ -3,7 +3,7 @@
 **Application de suivi de colis et conteneurs — Bénin**  
 Développée par **Fa-izou ADAMOU** · Laravel 12 + React + MySQL
 
-[![Demo](https://img.shields.io/badge/🌐_Démo_en_ligne-ColiTrack-orange)](https://colitrack.up.railway.app)
+[![Demo](https://img.shields.io/badge/🌐_Démo_en_ligne-ColiTrack-orange)](https://colitrack-app-production.up.railway.app)
 [![Laravel](https://img.shields.io/badge/Laravel-12-red)](https://laravel.com)
 [![React](https://img.shields.io/badge/React-18-blue)](https://react.dev)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
@@ -98,6 +98,10 @@ php artisan serve
 ```
 
 Ouvrir **http://localhost:8000**
+
+### Démo en ligne
+
+**https://colitrack-app-production.up.railway.app**
 
 ### Compte admin
 | Email | Mot de passe |
