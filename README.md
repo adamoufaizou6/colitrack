@@ -63,7 +63,7 @@ ColiTrack permet de suivre en temps réel l'état de colis et de conteneurs sur 
 ### Étapes
 
 ```bash
-git clone https://github.com/faizouadamou/colitrack.git
+git clone https://github.com/adamoufaizou6/colitrack.git
 cd colitrack
 
 composer install
@@ -139,7 +139,7 @@ resources/js/components/
 
 **Fa-izou ADAMOU**  
 📧 adamoufaizou6@gmail.com  
-🔗 [github.com/faizouadamou](https://github.com/faizouadamou)
+🔗 [github.com/adamoufaizou6](https://github.com/adamoufaizou6)
 
 ---
 
