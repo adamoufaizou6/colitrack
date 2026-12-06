@@ -1,0 +1,5 @@
+{
+  "deploy": {
+    "startCommand": "php artisan migrate --force && php artisan db:seed --force && php artisan storage:link --quiet && php artisan optimize && frankenphp run --config /Caddyfile"
+  }
+}

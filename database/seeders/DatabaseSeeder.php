@@ -13,6 +13,10 @@ class DatabaseSeeder extends Seeder
 
     public function run(): void
     {
+        if (User::where('email', 'admin@colitrack.bj')->exists()) {
+            return;
+        }
+
         User::factory()->create([
             'name'     => 'Admin Atral',
             'email'    => 'admin@colitrack.bj',
